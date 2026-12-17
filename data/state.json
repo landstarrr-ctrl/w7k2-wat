@@ -200,9 +200,52 @@
   "bizinfo:PBLN_000000000128415": "독일아헨대학연계글로벌기술협력및공동r&d기획지원참여기업연구기관모집4극3특전북특별자치도지역자율r&d사업오픈이노베이션랩",
   "bizinfo:PBLN_000000000128414": "대중견기업오픈이노베이션기술협업이음프로그램포스코연계비즈니스밋업참가기업연구기관모집4극3특전북특별자치도지역자율r&d사업오픈이노베이션랩",
   "bizinfo:PBLN_000000000128412": "경기부천시2027년sxswexposouthbysouthwestexpo2027참가기업모집",
-  "iris:025337": "2027년스케일업기술사업화프로그램2단계r&d지원신규과제"
+  "iris:025337": "2027년스케일업기술사업화프로그램2단계r&d지원신규과제",
+  "bizinfo:PBLN_000000000128438": "인천2026년피지컬ai모사가상환경실증지원사업참여기업모집",
+  "bizinfo:PBLN_000000000128435": "2027년whxworldhealthexpodubai부스참여기업모집"
  },
  "items": [
+  {
+   "id": "bizinfo:PBLN_000000000128438",
+   "source": "기업마당",
+   "title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
+   "org": "인천광역시 / 인천테크노파크",
+   "ministry": "인천광역시",
+   "period": "2026-12-16 ~ 2026-12-31",
+   "posted": "2026-12-17",
+   "keywords": [
+    "AI·실증",
+    "피지컬AI"
+   ],
+   "tags": "기술,인천,모사,피지컬AI,2026,가상환경,실증,인천테크노파크,인천광역시,AI",
+   "tkey": "인천2026년피지컬ai모사가상환경실증지원사업참여기업모집",
+   "found_at": "2026-12-17T16:05+09:00",
+   "groups": [
+    "제조AI·AX",
+    "피지컬AI·로봇"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128435",
+   "source": "기업마당",
+   "title": "2027년 WHX(World Health Expo) Dubai 부스 참여 기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435",
+   "org": "산업통상부 / 범부처통합헬스케어협회",
+   "ministry": "산업통상부",
+   "period": "2026-12-14 ~ 2026-12-28",
+   "posted": "2026-12-17",
+   "keywords": [
+    "AI·산업",
+    "인공지능·산업"
+   ],
+   "tags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,Dubai,스마트디지털헬스케어,WHX,산업통상부,범부처통합헬스케어협회,2026,한국바이오특화센터협의회,정보통신기술,두바이,전시,IoT,사물인터넷,디지털헬스케어,ICT,전시회,박람회,의료기기,인공지능,AI,해외,마케팅,World Health,Expo",
+   "tkey": "2027년whxworldhealthexpodubai부스참여기업모집",
+   "found_at": "2026-12-17T16:05+09:00",
+   "groups": [
+    "제조AI·AX"
+   ]
+  },
   {
    "id": "iris:025337",
    "source": "IRIS",
@@ -3967,47 +4010,47 @@
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "중기부 누리집": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "IRIS": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "KOSMO 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "KOSMO 모집공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "SMTECH 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   },
   "로봇산업진흥원 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-17",
-   "ok_time": "2026-12-17T09:52+09:00"
+   "ok_time": "2026-12-17T16:05+09:00"
   }
  },
  "heartbeat": "2026-12-17",
- "updated": "2026-12-17T09:52+09:00",
+ "updated": "2026-12-17T16:05+09:00",
  "fix": "mss-v3",
  "cfg_hash": "17193d8d9f67",
  "dash_hash": "c1f366b3b110"
