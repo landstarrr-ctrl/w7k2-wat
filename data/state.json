@@ -202,9 +202,27 @@
   "bizinfo:PBLN_000000000128412": "경기부천시2027년sxswexposouthbysouthwestexpo2027참가기업모집",
   "iris:025337": "2027년스케일업기술사업화프로그램2단계r&d지원신규과제",
   "bizinfo:PBLN_000000000128438": "인천2026년피지컬ai모사가상환경실증지원사업참여기업모집",
-  "bizinfo:PBLN_000000000128435": "2027년whxworldhealthexpodubai부스참여기업모집"
+  "bizinfo:PBLN_000000000128435": "2027년whxworldhealthexpodubai부스참여기업모집",
+  "iris:024957": "2027년cvc대중견중소기업협력r&d2단계사업"
  },
  "items": [
+  {
+   "id": "iris:024957",
+   "source": "IRIS",
+   "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmPrg=ancmIng&ancmId=024957",
+   "org": "산업통상부 / 한국산업기술진흥원",
+   "ministry": "산업통상부",
+   "period": "2026-12-18 ~ 2027-01-11",
+   "posted": "2026-12-18",
+   "status": "",
+   "keywords": [],
+   "tkey": "2027년cvc대중견중소기업협력r&d2단계사업",
+   "found_at": "2026-12-18T11:05+09:00",
+   "groups": [
+    "기타"
+   ]
+  },
   {
    "id": "bizinfo:PBLN_000000000128438",
    "source": "기업마당",
@@ -4010,47 +4028,47 @@
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "중기부 누리집": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "IRIS": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "KOSMO 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "KOSMO 모집공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "SMTECH 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   },
   "로봇산업진흥원 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T08:00+09:00"
+   "ok_time": "2026-12-18T11:05+09:00"
   }
  },
  "heartbeat": "2026-12-18",
- "updated": "2026-12-18T08:00+09:00",
+ "updated": "2026-12-18T11:05+09:00",
  "fix": "mss-v3",
  "cfg_hash": "17193d8d9f67",
  "dash_hash": "c1f366b3b110"
