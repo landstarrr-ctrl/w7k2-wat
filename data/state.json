@@ -203,9 +203,54 @@
   "iris:025337": "2027년스케일업기술사업화프로그램2단계r&d지원신규과제",
   "bizinfo:PBLN_000000000128438": "인천2026년피지컬ai모사가상환경실증지원사업참여기업모집",
   "bizinfo:PBLN_000000000128435": "2027년whxworldhealthexpodubai부스참여기업모집",
-  "iris:024957": "2027년cvc대중견중소기업협력r&d2단계사업"
+  "iris:024957": "2027년cvc대중견중소기업협력r&d2단계사업",
+  "bizinfo:PBLN_000000000128462": "항만자율하역이송장비ax실증사업선정계획",
+  "bizinfo:PBLN_000000000128456": "대구2026년창업도시프로젝트창업기업시험인증분석지원사업지원대상기업모집"
  },
  "items": [
+  {
+   "id": "bizinfo:PBLN_000000000128462",
+   "source": "기업마당",
+   "title": "항만 자율하역이송장비 AX 실증사업 선정계획 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128462",
+   "org": "해양수산부 / 해양수산과학기술진흥원",
+   "ministry": "해양수산부",
+   "period": "2026-12-28 ~ 2027-01-11",
+   "posted": "2026-12-18",
+   "keywords": [
+    "AX",
+    "AI·실증",
+    "디지털트윈",
+    "피지컬AI"
+   ],
+   "tags": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,ALV설계,자율하역이송장비,피지컬AI,2026,AX,실증사업,항만,컨소시엄,검증,해양수산부,해양수산과학기술진흥원,디지털트윈",
+   "tkey": "항만자율하역이송장비ax실증사업선정계획",
+   "found_at": "2026-12-19T04:40+09:00",
+   "groups": [
+    "제조AI·AX",
+    "자율형공장·디지털트윈",
+    "피지컬AI·로봇"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128456",
+   "source": "기업마당",
+   "title": "[대구] 2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업 지원대상 기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128456",
+   "org": "대구광역시 / 한국로봇산업진흥원",
+   "ministry": "대구광역시",
+   "period": "2026-12-16 ~ 2027-02-26",
+   "posted": "2026-12-18",
+   "keywords": [
+    "로봇·산업"
+   ],
+   "tags": "기술,대구,2026,한국로봇산업진흥원,창업도시,시험인증,인프라,시설,장비,기술지원,로봇기업,대구광역시",
+   "tkey": "대구2026년창업도시프로젝트창업기업시험인증분석지원사업지원대상기업모집",
+   "found_at": "2026-12-19T04:40+09:00",
+   "groups": [
+    "피지컬AI·로봇"
+   ]
+  },
   {
    "id": "iris:024957",
    "source": "IRIS",
@@ -4026,51 +4071,49 @@
  "sources": {
   "기업마당": {
    "initialized": true,
-   "fails": 2,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T11:05+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=im8Z1q&dataType=json&searchCnt=300 (Caused by ConnectTimeoutError(<HTTPSC"
+   "fails": 0,
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "중기부 누리집": {
    "initialized": true,
-   "fails": 2,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T11:05+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.mss.go.kr', port=443): Max retries exceeded with url: /site/smba/ex/bbs/List.do?cbIdx=310 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mss.go.kr', por"
+   "fails": 0,
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "IRIS": {
    "initialized": true,
    "fails": 0,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T23:56+09:00"
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "KOSMO 사업공고": {
    "initialized": true,
    "fails": 0,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T23:56+09:00"
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "KOSMO 모집공고": {
    "initialized": true,
    "fails": 0,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T23:56+09:00"
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "SMTECH 사업공고": {
    "initialized": true,
    "fails": 0,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T23:56+09:00"
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   },
   "로봇산업진흥원 사업공고": {
    "initialized": true,
    "fails": 0,
-   "ok_at": "2026-12-18",
-   "ok_time": "2026-12-18T23:56+09:00"
+   "ok_at": "2026-12-19",
+   "ok_time": "2026-12-19T04:40+09:00"
   }
  },
- "heartbeat": "2026-12-18",
- "updated": "2026-12-18T23:56+09:00",
+ "heartbeat": "2026-12-19",
+ "updated": "2026-12-19T04:40+09:00",
  "fix": "mss-v3",
  "cfg_hash": "17193d8d9f67",
  "dash_hash": "c1f366b3b110"
