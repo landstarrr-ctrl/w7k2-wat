@@ -209,9 +209,51 @@
   "bizinfo:PBLN_000000000128479": "2027년기술확산형협업지능피지컬ai연구개발사업현장실증r&d프로젝트참여컨소시엄모집",
   "bizinfo:PBLN_000000000128476": "강원삼척시복합스테이션ai안전운영시스템기업모집",
   "bizinfo:PBLN_000000000128470": "2027년스케일업기술사업화프로그램사업2단계r&d지원선정",
-  "bizinfo:PBLN_000000000128466": "2027년환경기술개발사업신규과제추진계획"
+  "bizinfo:PBLN_000000000128466": "2027년환경기술개발사업신규과제추진계획",
+  "kosmo-8747:2026-N-0096": "2027년스마트공장수준확인사업간접보조사업자모집확인기관",
+  "bizinfo:PBLN_000000000128493": "2027년5극3특성장엔진사업화지원사업신규과제모집"
  },
  "items": [
+  {
+   "id": "kosmo-8747:2026-N-0096",
+   "source": "KOSMO 모집공고",
+   "title": "2027년 스마트공장 수준확인 사업 간접 보조사업자 모집 공고(확인기관)",
+   "url": "https://www.smart-factory.kr/usr/bg/ra/ma/rcrtPbanc",
+   "org": "",
+   "notice_no": "",
+   "period": "",
+   "posted": "2026-12-23",
+   "keywords": [
+    "스마트공장",
+    "수준확인"
+   ],
+   "ministry": "중소벤처기업부",
+   "status": "",
+   "tkey": "2027년스마트공장수준확인사업간접보조사업자모집확인기관",
+   "found_at": "2026-12-22T20:20+09:00",
+   "groups": [
+    "스마트공장"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128493",
+   "source": "기업마당",
+   "title": "2027년 5극3특 성장엔진 사업화 지원사업 신규과제 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128493",
+   "org": "중소벤처기업부 / 중소기업기술정보진흥원",
+   "ministry": "중소벤처기업부",
+   "period": "2027-01-11 ~ 2027-01-22",
+   "posted": "2026-12-22",
+   "keywords": [
+    "공정혁신"
+   ],
+   "tags": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,글로벌기업,중소기업기술정보진흥원,중소벤처기업부,중견기업,중소기업,컨소시엄,5극3특,사업화,제품화,검증,인증,실증,공정혁신,기술사업화,시장진입,테크노파크",
+   "tkey": "2027년5극3특성장엔진사업화지원사업신규과제모집",
+   "found_at": "2026-12-22T20:20+09:00",
+   "groups": [
+    "자동화·공정혁신"
+   ]
+  },
   {
    "id": "bizinfo:PBLN_000000000128479",
    "source": "기업마당",
@@ -4158,51 +4200,49 @@
  "sources": {
   "기업마당": {
    "initialized": true,
-   "fails": 1,
+   "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T07:56+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=im8Z1q&dataType=json&searchCnt=300 (Caused by ConnectTimeoutError(<HTTPSC"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "중기부 누리집": {
    "initialized": true,
-   "fails": 1,
+   "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T07:56+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.mss.go.kr', port=443): Max retries exceeded with url: /site/smba/ex/bbs/List.do?cbIdx=310 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mss.go.kr', por"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "IRIS": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T12:49+09:00"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "KOSMO 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T12:49+09:00"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "KOSMO 모집공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T12:49+09:00"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "SMTECH 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T12:49+09:00"
+   "ok_time": "2026-12-22T20:20+09:00"
   },
   "로봇산업진흥원 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-22",
-   "ok_time": "2026-12-22T12:49+09:00"
+   "ok_time": "2026-12-22T20:20+09:00"
   }
  },
  "heartbeat": "2026-12-22",
- "updated": "2026-12-22T12:49+09:00",
+ "updated": "2026-12-22T20:20+09:00",
  "fix": "mss-v3",
  "cfg_hash": "17193d8d9f67",
  "dash_hash": "c1f366b3b110"
