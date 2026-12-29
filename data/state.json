@@ -228,9 +228,108 @@
   "bizinfo:PBLN_000000000128526": "2027년스마트공장구축지원사업모집수정",
   "bizinfo:PBLN_000000000128540": "2026년3차ai기반분산에너지특화지역지원사업",
   "bizinfo:PBLN_000000000128529": "2027년중앙부처및지방정부창업지원사업통합",
-  "iris:025577": "2027년ai기반바이오데이터소재통합활용지원사업신규과제선정계획"
+  "iris:025577": "2027년ai기반바이오데이터소재통합활용지원사업신규과제선정계획",
+  "mss:987b257b8a5b": "2027년중소기업스마트서비스주관기관모집",
+  "bizinfo:PBLN_000000000128559": "2027년ai기반항만안전관리플랫폼개발신규과제선정계획",
+  "bizinfo:PBLN_000000000128556": "전남광주2027년행안부형마을기업모집",
+  "bizinfo:PBLN_000000000128552": "2027년착수민군겸용기술개발사업주관연구개발기관선정",
+  "bizinfo:PBLN_000000000128542": "2027년1차식품의약품안전처출연연구개발사업신규과제통합"
  },
  "items": [
+  {
+   "id": "mss:987b257b8a5b",
+   "source": "중기부 누리집",
+   "ministry": "중소벤처기업부",
+   "title": "2027년 중소기업 스마트서비스 주관기관 모집 공고",
+   "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
+   "keywords": [
+    "스마트서비스"
+   ],
+   "period": "2026-12-29 ~ 2026-01-18",
+   "org": "중소기업인공지능확산추진단",
+   "posted": "2026-12-29",
+   "tkey": "2027년중소기업스마트서비스주관기관모집",
+   "found_at": "2026-12-29T11:53+09:00",
+   "groups": [
+    "데이터·솔루션·R&D"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128559",
+   "source": "기업마당",
+   "title": "2027년 AI 기반 항만 안전관리 플랫폼 개발 신규과제 선정계획 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128559",
+   "org": "해양수산부 / 해양수산과학기술진흥원",
+   "ministry": "해양수산부",
+   "period": "2027-01-14 ~ 2027-01-28",
+   "posted": "2026-12-28",
+   "keywords": [
+    "AI·중소"
+   ],
+   "tags": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,개발,해양수산부,해양수산과학기술진흥원,연구개발,AI,중소기업,안전관리,항만",
+   "tkey": "2027년ai기반항만안전관리플랫폼개발신규과제선정계획",
+   "found_at": "2026-12-29T11:53+09:00",
+   "groups": [
+    "제조AI·AX"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128556",
+   "source": "기업마당",
+   "title": "[전남광주] 2027년 행안부형 마을기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128556",
+   "org": "전남광주통합특별시 / 직접수행",
+   "ministry": "전남광주통합특별시",
+   "period": "2026-12-24 ~ 2027-01-07",
+   "posted": "2026-12-28",
+   "keywords": [
+    "설비·고도화"
+   ],
+   "tags": "경영,전남광주,전남광주통합특별시,2026,마을기업육성사업,자산취득비,시설비,운영비,신규,지정,재지정,고도화,인건비,직접수행,마을기업",
+   "tkey": "전남광주2027년행안부형마을기업모집",
+   "found_at": "2026-12-29T11:53+09:00",
+   "groups": [
+    "자동화·공정혁신"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128552",
+   "source": "기업마당",
+   "title": "2027년 착수 민ㆍ군겸용기술개발사업 주관연구개발기관 선정 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128552",
+   "org": "산업통상부 / 민군협력진흥원",
+   "ministry": "산업통상부",
+   "period": "2026-12-22 ~ 2027-01-28",
+   "posted": "2026-12-28",
+   "keywords": [
+    "기술개발·산업"
+   ],
+   "tags": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,산업통상부,민군협력진흥원,민군기술협력사업,민군기술개발사업,기술개발,기술개발사업,연구개발기관,개발과제",
+   "tkey": "2027년착수민군겸용기술개발사업주관연구개발기관선정",
+   "found_at": "2026-12-29T11:53+09:00",
+   "groups": [
+    "데이터·솔루션·R&D"
+   ]
+  },
+  {
+   "id": "bizinfo:PBLN_000000000128542",
+   "source": "기업마당",
+   "title": "2027년 1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128542",
+   "org": "식품의약품안전처 / 한국보건산업진흥원",
+   "ministry": "식품의약품안전처",
+   "period": "2026-12-24 ~ 2027-01-25",
+   "posted": "2026-12-28",
+   "keywords": [
+    "AI·산업"
+   ],
+   "tags": "기술,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,스마트식품안전,2026,디지털기반,규제대응,안전성평가,바이오의약품,품질인증,연구개발비,화장품,AI,식품의약품안전처,한국보건산업진흥원,중견기업,중소기업",
+   "tkey": "2027년1차식품의약품안전처출연연구개발사업신규과제통합",
+   "found_at": "2026-12-29T11:53+09:00",
+   "groups": [
+    "제조AI·AX"
+   ]
+  },
   {
    "id": "iris:025577",
    "source": "IRIS",
@@ -4516,51 +4615,49 @@
  "sources": {
   "기업마당": {
    "initialized": true,
-   "fails": 2,
-   "ok_at": "2026-12-28",
-   "ok_time": "2026-12-28T10:35+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /uss/rss/bizinfoApi.do?crtfcKey=im8Z1q&dataType=json&searchCnt=300 (Caused by ConnectTimeoutError(<HTTPSC"
+   "fails": 0,
+   "ok_at": "2026-12-29",
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "중기부 누리집": {
    "initialized": true,
-   "fails": 2,
-   "ok_at": "2026-12-28",
-   "ok_time": "2026-12-28T10:35+09:00",
-   "error": "접속 실패: HTTPSConnectionPool(host='www.mss.go.kr', port=443): Max retries exceeded with url: /site/smba/ex/bbs/List.do?cbIdx=310 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mss.go.kr', por"
+   "fails": 0,
+   "ok_at": "2026-12-29",
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "IRIS": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-29",
-   "ok_time": "2026-12-29T04:57+09:00"
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "KOSMO 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-29",
-   "ok_time": "2026-12-29T04:57+09:00"
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "KOSMO 모집공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-29",
-   "ok_time": "2026-12-29T04:57+09:00"
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "SMTECH 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-29",
-   "ok_time": "2026-12-29T04:57+09:00"
+   "ok_time": "2026-12-29T11:53+09:00"
   },
   "로봇산업진흥원 사업공고": {
    "initialized": true,
    "fails": 0,
    "ok_at": "2026-12-29",
-   "ok_time": "2026-12-29T04:57+09:00"
+   "ok_time": "2026-12-29T11:53+09:00"
   }
  },
  "heartbeat": "2026-12-29",
- "updated": "2026-12-29T04:57+09:00",
+ "updated": "2026-12-29T11:53+09:00",
  "fix": "mss-v3",
  "cfg_hash": "17193d8d9f67",
  "dash_hash": "c1f366b3b110"
